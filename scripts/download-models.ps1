@@ -1,7 +1,5 @@
 # 下载 SleekTrans 需要的大模型（Qwen2.5-1.5B-Instruct Q4_K_M，约 1.0 GB）
 #
-# OCR 模型和词典已经随仓库提供，只有这个 GGUF 体积太大不进仓库。
-#
 # 用法（在仓库根目录）：
 #   powershell -ExecutionPolicy Bypass -File scripts\download-models.ps1
 #   powershell -ExecutionPolicy Bypass -File scripts\download-models.ps1 -Dest C:\SleekTrans
