@@ -37,7 +37,7 @@ SleekTrans 把这一圈压成一次框选：**按热键 → 拖框 → 译文盖
 git clone <this repo>
 cd SleekTrans
 
-# 1. 取大模型（OCR 模型和词典已随仓库提供，只有 GGUF 需要下载，约 1.0 GB）
+# 1. 下载 GGUF 翻译模型（约 1.0 GB）
 powershell -ExecutionPolicy Bypass -File scripts\download-models.ps1
 
 # 2. 编译
