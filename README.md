@@ -113,3 +113,6 @@ OCR 模型与词典（`src/SleekTrans/models/`，约 25 MB）随仓库提供；
 | [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) | Apache-2.0 |
 | [ECDICT](https://github.com/skywind3000/ECDICT)（英汉词典来源） | MIT |
 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html)（日中词典来源） | CC BY-SA 4.0 |
+
+## 下载：[SleekTrans v1.0.0 完整包（1.17 GB，含模型）](https://github.com/WillSSSSuperP/SleekTrans/releases/latest)
+解压 → 双击 `SleekTrans.exe`，自动安装到 `C:\SleekTrans`。
