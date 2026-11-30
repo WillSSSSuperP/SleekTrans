@@ -89,9 +89,6 @@ tools/           ECDICT / JMdict → TSV 的转换器（生成词典用）
 - 英汉词典：由 [ECDICT](https://github.com/skywind3000/ECDICT) 转换（MIT）
 - 日中词表：由 [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) 转换（CC BY-SA 4.0，需署名）
 
-OCR 模型与词典（`src/SleekTrans/models/`，约 25 MB）随仓库提供；
-1.0 GB 的 GGUF 不进仓库，用 `scripts/download-models.ps1` 下载。
-
 ## 许可证
 
 源代码采用 **MIT** 许可证，见 [LICENSE](LICENSE)。
