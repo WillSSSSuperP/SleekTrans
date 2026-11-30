@@ -1,0 +1,30 @@
+# 编译产物
+bin/
+obj/
+dist/
+out/
+publish/
+
+# 大模型：不进仓库，用 scripts/download-models.ps1 获取（约 1.0 GB）
+models/gguf/
+*.gguf
+
+# 运行时产出的日志/截图
+*.log
+*-diag.txt
+*-selftest.png
+
+# 用户配置
+config.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
